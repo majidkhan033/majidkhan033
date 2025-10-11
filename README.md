@@ -11,7 +11,7 @@
 
 - 🤝 I’m looking for help with **Web development**
 
-- 👨‍💻 Portfolio Link [https://majids-portfolio.vercel.app/](https://majids-portfolio.vercel.app/)
+- 👨‍💻 Portfolio Link [https://majids-portfolio.vercel.app/](https://majid-khan-portfolio-website.vercel.app/)
 
 - 🌱 MongoDB Certificate [https://university.mongodb.com/courses/M001/2022_September_13/completion](https://university.mongodb.com/courses/M001/2022_September_13/completion)
 
