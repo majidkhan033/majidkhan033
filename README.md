@@ -1,33 +1,73 @@
-<h1 align="center">Hi 👋, I'm Abdul Majid Khan</h1>
-<h3 align="center">A passionate full stack web developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=majidkhan033&label=Profile%20views&color=0e75b6&style=flat" alt="majidkhan033" /> </p>
+<img src="https://raw.githubusercontent.com/majidkhan033/majid-portfolio/main/public/favicon.svg" width="56" alt="MK" />
 
-<p align="left"> <a href="https://twitter.com/majid_khan17" target="blank"><img src="https://img.shields.io/twitter/follow/majid_khan17?logo=twitter&style=for-the-badge" alt="majid_khan17" /></a> </p>
+# Hi, I’m Abdul Majid Khan 👋
 
-- 🔭 I’m currently working on **Full stack projects**
+**Product Quality Manager at EnactOn Technologies · India**
 
-- 👯 I’m looking to collaborate on **open source**
+I build web apps and test what happens when things go wrong.
 
-- 🤝 I’m looking for help with **Web development**
+[![Portfolio](https://img.shields.io/badge/Portfolio-D4B688?style=for-the-badge&logo=vercel&logoColor=241F19)](https://abdulmajidkhan.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-254661?style=for-the-badge)](https://www.linkedin.com/in/abdul-majid-khan-0563bb192/)
+[![Email](https://img.shields.io/badge/Email-332C24?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kmajid748@gmail.com)
 
-- 👨‍💻 Portfolio Link [https://majids-portfolio.vercel.app/](https://majid-khan-portfolio-website.vercel.app/)
+</div>
 
-- 🌱 MongoDB Certificate [https://university.mongodb.com/courses/M001/2022_September_13/completion](https://university.mongodb.com/courses/M001/2022_September_13/completion)
+## How I test
 
-- 💬 Ask me about **MERN stack**
+> **A renewal payment fails. What does the patient see the next time they sign in?**
 
-- 📫 How to reach me **kmajid748@gmail.com**
+I lead release testing for a telehealth platform. I’ve tested patient, provider, and admin workflows across **20+ US states**. I automate repeatable checks with **Playwright** and explore edge cases by hand.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/majid_khan17" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="majid_khan17" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/www.linkedin.com/in/abdul-majid-khan-0563bb192" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/abdul-majid-khan-0563bb192" height="30" width="40" /></a>
-<a href="https://instagram.com/_majidkhann_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_majidkhann_" height="30" width="40" /></a>
-<a href="https://medium.com/@_majidkhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@_majidkhan" height="30" width="40" /></a>
-</p>
+My full-stack background helps me trace a failure from the browser to the API and database. When I fix a bug, I go back through the original user journey to verify the change.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+| Workflow | Questions I ask before release |
+| --- | --- |
+| **Patient intake** | Does changing the state update the forms, available services, and provider eligibility? |
+| **Billing** | After a failed renewal or a refund, do the patient and admin views agree? |
+| **Notifications** | Did the right event trigger the email or SMS? Did it reach the recipient? |
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=majidkhan033&show_icons=true&locale=en&layout=compact" alt="majidkhan033" /></p>
+## Freelance projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/majidkhan033/majid-portfolio/main/public/nest.jpg" alt="Nest and Bloom cleaning services homepage" />
+<h3><a href="https://nest-and-bloom-web2.vercel.app/">Nest &amp; Bloom ↗</a></h3>
+I built a booking flow that alerts the cleaning team by email. Once they confirm a visit, the customer gets a calendar invite with a 30-minute reminder.
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/majidkhan033/majid-portfolio/main/public/elite.jpg" alt="Elite Drilling homepage" />
+<h3><a href="https://elite-drlling-updated.vercel.app/">Elite Drilling ↗</a></h3>
+I organized drilling projects in Qatar by location and gave each site a dedicated page so the team can share a specific project with a client.
+</td>
+</tr>
+</table>
+
+## My toolkit
+
+**Testing** &nbsp; `Playwright` `Postman` `API testing` `End-to-end testing`  
+**Full stack** &nbsp; `TypeScript` `JavaScript` `React` `Node.js` `Express` `MongoDB`
+
+<details>
+<summary>More tools and training</summary>
+
+- **Frontend** — HTML, CSS, Tailwind CSS, Bootstrap
+- **Languages and databases** — Python, PHP, Java, MySQL
+- **Workflow** — Git, GitHub, Linux, Jira, Confluence
+- **Training** — [MongoDB University · M001 certificate](https://university.mongodb.com/courses/M001/2022_September_13/completion)
+
+</details>
+
+## Let’s work together
+
+I’m interested in **SDET roles** and open-source projects that need better test coverage. If you have a tricky browser bug or a MERN app that needs end-to-end tests, [email me](mailto:kmajid748@gmail.com).
+
+<div align="center">
+
+[Medium](https://medium.com/@_majidkhan) &nbsp; · &nbsp; [X](https://twitter.com/majid_khan17) &nbsp; · &nbsp; [Instagram](https://instagram.com/_majidkhann_)
+
+![Profile views](https://komarev.com/ghpvc/?username=majidkhan033&label=Profile%20views&color=80613e&style=flat)
+
+</div>
